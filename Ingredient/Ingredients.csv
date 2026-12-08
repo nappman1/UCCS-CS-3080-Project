@@ -1,0 +1,719 @@
+Name,Tags
+beer,Alcoholic Beverages
+champagne,Alcoholic Beverages
+cider,Alcoholic Beverages
+gin,Alcoholic Beverages
+liquor,Alcoholic Beverages
+port,Alcoholic Beverages
+rum,Alcoholic Beverages
+bourbon,Alcoholic Beverages
+sake,Alcoholic Beverages
+sherry,Alcoholic Beverages
+spirit,Alcoholic Beverages
+vermouth,Alcoholic Beverages
+vodka,Alcoholic Beverages
+whisky,Alcoholic Beverages
+tequila,Alcoholic Beverages
+wine,Alcoholic Beverages
+bagel,Breads
+brioche,"Breads,Oats and Grains,Eggs,Dairy"
+challah,"Breads,Oats and Grains,Eggs"
+crumb,Breads
+pan,Breads
+phyllo,Breads
+piki,Breads
+rolls,Breads
+zwieback,Breads
+baguette,"Breads,Oats and Grains"
+bread,"Breads,Oats and Grains"
+ciabatta,"Breads,Oats and Grains"
+cresent,"Breads,Oats and Grains"
+dough,"Breads,Oats and Grains"
+focaccia,"Breads,Oats and Grains"
+pancake,"Breads,Oats and Grains"
+pita,"Breads,Oats and Grains"
+pizza,"Breads,Oats and Grains"
+tortilla,"Breads,Oats and Grains"
+pumpernickel,"Breads,Oats and Grains"
+cake,"Breads,Oats and Grains,Eggs"
+akutaq,Confectioneries
+assorted candy color,Confectioneries
+cacao,Confectioneries
+caramel topping,Confectioneries
+chocolate,Confectioneries
+cocoa,Confectioneries
+brownie,Confectioneries
+cone,Confectioneries
+confectioner,Confectioneries
+butterscotch,Confectioneries
+fudge,Confectioneries
+gelatin,Confectioneries
+gum,Confectioneries
+honey,Confectioneries
+icing,Confectioneries
+junket,Confectioneries
+liquorice,Confectioneries
+lolipop,Confectioneries
+marshmellow,Confectioneries
+marshmallow,Confectioneries
+marzipan,Confectioneries
+mousse,Confectioneries
+nougat,Confectioneries
+pastry,Confectioneries
+pudding,Confectioneries
+puff pastry,Confectioneries
+shake,Confectioneries
+sugar,Confectioneries
+sugar substitute,Confectioneries
+sweet custard,Confectioneries
+syrup,Confectioneries
+tapioca pearl,Confectioneries
+toffee,Confectioneries
+brie,Dairy
+butter,Dairy
+casein,Dairy
+cheddar,Dairy
+cheese,Dairy
+condensed,Dairy
+cottage,Dairy
+cream,Dairy
+gorgonzola,Dairy
+dulce,Dairy
+evaporated,Dairy
+feta,Dairy
+gouda,Dairy
+harvarti,Dairy
+queso,Dairy
+heavy whipping cream,Dairy
+kefir,Dairy
+milk,Dairy
+monterey,Dairy
+mozzarella,Dairy
+parm,Dairy
+part-skim,Dairy
+provolone,Dairy
+romano,Dairy
+skim,Dairy
+swiss,Dairy
+whey,Dairy
+whipped,Dairy
+whole-milk,Dairy
+ymer,Dairy
+yogurt,Dairy
+biscuit,"Dairy,Breads"
+ice cream,"Dairy,Confectioneries"
+egg,Eggs
+mayo,Eggs
+canola,Fats and Oils
+dripping,Fats and Oils
+lard,Fats and Oils
+margarine,Fats and Oils
+oil,Fats and Oils
+palm,Fats and Oils
+shortening,Fats and Oils
+tallow,Fats and Oils
+vinegar,Fats and Oils
+abalone,Fish
+agar,Fish
+algae,Fish
+anchovy,Fish
+anguilliform,Fish
+ascidians,Fish
+bass,Fish
+blackfish,Fish
+burbot,Fish
+carp,Fish
+charr,Fish
+chiton,Fish
+cisco,Fish
+clam,Fish
+cod,Fish
+crab,Fish
+croaker,Fish
+cusk,Fish
+dab,Fish
+eel,Fish
+fish,Fish
+freshwater,Fish
+frog,Fish
+gadiform,Fish
+garfish,Fish
+grouper,Fish
+haddock,Fish
+halibut,Fish
+herring,Fish
+kelp,Fish
+kombu,Fish
+lobster,Fish
+lumpsucker,Fish
+mackerel,Fish
+macroalgae,Fish
+menhaden,Fish
+mollusk,Fish
+moss,Fish
+mussel,Fish
+ocean pout,Fish
+octopus,Fish
+oyster,Fish
+perciformes,Fish
+pike,Fish
+pikeperch,Fish
+pollock,Fish
+pompano,Fish
+purple laver,Fish
+rainbow smelt,Fish
+roe,Fish
+roughy,Fish
+salmon,Fish
+sardine,Fish
+scallop,Fish
+scup,Fish
+shad,Fish
+shark,Fish
+shrimp,Fish
+smelt,Fish
+snapper,Fish
+sole,Fish
+squid,Fish
+striped,Fish
+sturgeon,Fish
+sucker,Fish
+thunnus,Fish
+tilapia,Fish
+trout,Fish
+tuna,Fish
+tunicate,Fish
+turbot,Fish
+wakame,Fish
+walleye,Fish
+whale,Fish
+whiting,Fish
+yellowtail amberjack,Fish
+abiyuch,Fruit
+acerola,Fruit
+apple,Fruit
+apricot,Fruit
+banana,Fruit
+berry,Fruit
+cantaloupe melon,Fruit
+cherimoya,Fruit
+cherries,Fruit
+cherry,Fruit
+clementine,Fruit
+coconut,Fruit
+currant,Fruit
+date,Fruit
+durian,Fruit
+feijoa,Fruit
+fig,Fruit
+fruit,Fruit
+goji,Fruit
+grape,Fruit
+guava,Fruit
+hawthorn,Fruit
+jackfruit,Fruit
+jujube,Fruit
+kiwi,Fruit
+kumquat,Fruit
+lemon,Fruit
+lichee,Fruit
+lime,Fruit
+longan,Fruit
+loquat,Fruit
+mango,Fruit
+mangosteen,Fruit
+medlar,Fruit
+mikan,Fruit
+mundu,Fruit
+nance,Fruit
+naranjilla,Fruit
+nectarine,Fruit
+orange,Fruit
+papaya,Fruit
+peach,Fruit
+pear,Fruit
+persimmon,Fruit
+pineapple,Fruit
+pitanga,Fruit
+pitaya,Fruit
+plantain,Fruit
+plum,Fruit
+pome,Fruit
+preserve,Fruit
+pummelo,Fruit
+quince,Fruit
+raisin,Fruit
+rambutan,Fruit
+berry,Fruit
+berries,Fruit
+sapodilla,Fruit
+soursop,Fruit
+tamarind,Fruit
+tangerine,Fruit
+wampee,Fruit
+watermelon,Fruit
+zest,Fruit
+adobo,Herbs and Spices
+alfalfa,Herbs and Spices
+amaranth,Herbs and Spices
+angelica,Herbs and Spices
+anise,Herbs and Spices
+balm,Herbs and Spices
+basil,Herbs and Spices
+borage,Herbs and Spices
+camomile,Herbs and Spices
+capers,Herbs and Spices
+caraway,Herbs and Spices
+cardamom,Herbs and Spices
+cayenne,Herbs and Spices
+chervil,Herbs and Spices
+chia,Herbs and Spices
+chive,Herbs and Spices
+chrysanthemum,Herbs and Spices
+cilantro,Herbs and Spices
+cinnamon,Herbs and Spices
+clove,Herbs and Spices
+coriander,Herbs and Spices
+cumin,Herbs and Spices
+dandelion,Herbs and Spices
+dill,Herbs and Spices
+dock,Herbs and Spices
+dried,Herbs and Spices
+epazote,Herbs and Spices
+fennel,Herbs and Spices
+fenugreek,Herbs and Spices
+fireweed,Herbs and Spices
+garlic,Herbs and Spices
+ginger,Herbs and Spices
+ginseng,Herbs and Spices
+grass,Herbs and Spices
+ground,Herbs and Spices
+guarana,Herbs and Spices
+horseradish,Herbs and Spices
+hyssop,Herbs and Spices
+leaf,Herbs and Spices
+leaves,Herbs and Spices
+linden,Herbs and Spices
+lovage,Herbs and Spices
+marjoram,Herbs and Spices
+mate,Herbs and Spices
+mentha,Herbs and Spices
+mint,Herbs and Spices
+mugwort,Herbs and Spices
+oregano,Herbs and Spices
+parsley,Herbs and Spices
+pond-lily,Herbs and Spices
+powder,Herbs and Spices
+primrose,Herbs and Spices
+purslane,Herbs and Spices
+quinoa,Herbs and Spices
+rose,Herbs and Spices
+rowal,Herbs and Spices
+safflower,Herbs and Spices
+saffron,Herbs and Spices
+sage,Herbs and Spices
+sago,Herbs and Spices
+salt,Herbs and Spices
+savory,Herbs and Spices
+seasoning,Herbs and Spices
+shea tree,Herbs and Spices
+sorrel,Herbs and Spices
+sourdock,Herbs and Spices
+spice,Herbs and Spices
+summer savory,Herbs and Spices
+tarragon,Herbs and Spices
+teff,Herbs and Spices
+thyme,Herbs and Spices
+turmeric,Herbs and Spices
+turnip,Herbs and Spices
+ucuhuba,Herbs and Spices
+vanilla,Herbs and Spices
+verbena,Herbs and Spices
+verbena,Herbs and Spices
+wasabi,Herbs and Spices
+watercress,Herbs and Spices
+welsh onion,Herbs and Spices
+anatidae,Meat
+bacon,"Meat,Pork"
+bison,Meat
+beef,"Meat,Beef"
+boar,Meat
+buffalo,Meat
+sasuage,"Meat,Pork"
+cattle,"Meat,Beef"
+bratwurst,"Meat,Pork"
+prosciutto,"Meat,Pork"
+chicken,"Meat,Chicken"
+cut,Meat
+deer,Meat
+duck,Meat
+dog,"Meat,Pork"
+meatball,"Meat,Beef"
+elk,Meat
+emu,Meat
+goat,Meat
+ham,"Meat,pork"
+lamb,Meat
+ostrich,Meat
+turkey,"Meat,Turkey"
+pheasant,Meat
+liver,Meat
+pig,"Meat,Pork"
+pork,"Meat,Pork"
+quail,Meat
+rabbit,Meat
+squab,Meat
+chorizo,Meat
+Kielbasa,Meat
+steak,"Meat,Beef"
+turkey,Meat
+arabica,Non-alcholic Beverages
+coffee,Non-alcholic Beverages
+drink,Non-alcholic Beverages
+energy drink,Non-alcholic Beverages
+juice,Non-alcholic Beverages
+mocha,Non-alcholic Beverages
+robusta,Non-alcholic Beverages
+soft,Non-alcholic Beverages
+tea,Non-alcholic Beverages
+acorn,Nuts and Seeds
+almond,Nuts and Seeds
+cashew,Nuts and Seeds
+cottonseed,Nuts and Seeds
+flaxseed,Nuts and Seeds
+ginkgo,Nuts and Seeds
+grapeseed,Nuts and Seeds
+hickory,Nuts and Seeds
+linseed,Nuts and Seeds
+macadamia,Nuts and Seeds
+mixed,Nuts and Seeds
+nut,Nuts and Seeds
+peanut,Nuts and Seeds
+pecan,Nuts and Seeds
+pili,Nuts and Seeds
+pine,Nuts and Seeds
+pinyon,Nuts and Seeds
+pistachio,Nuts and Seeds
+popcorn,Nuts and Seeds
+poppy,Nuts and Seeds
+rapeseed,Nuts and Seeds
+seed,Nuts and Seeds
+sesame,Nuts and Seeds
+Acini di pepe,Oats and Grains
+Agnolotti,Oats and Grains
+Al dente,Oats and Grains
+Al forno,Oats and Grains
+Alfabeto,Oats and Grains
+Anelli,Oats and Grains
+Anelloni,Oats and Grains
+noodle,Oats and Grains
+Barbina,Oats and Grains
+Barilla,Oats and Grains
+barley,Oats and Grains
+Bavette,Oats and Grains
+pretzle,Oats and Grains
+bran,Oats and Grains
+Biciclette,Oats and Grains
+Bigoli,Oats and Grains
+Boccoli,Oats and Grains
+Bucatini,Oats and Grains
+Buitoni,Oats and Grains
+Busiate,Oats and Grains
+Cacavelle,Oats and Grains
+Calamarata,Oats and Grains
+Calamaretti,Oats and Grains
+Campanelle,Oats and Grains
+Cannelloni,Oats and Grains
+Capelli d’angelo,Oats and Grains
+Capellini,Oats and Grains
+Cappelletti,Oats and Grains
+Cappelli del prete,Oats and Grains
+Capunti,Oats and Grains
+Caramelle,Oats and Grains
+Casarecce,Oats and Grains
+Casoncelli,Oats and Grains
+casonsèi,Oats and Grains
+Castellane,Oats and Grains
+Casunziei,Oats and Grains
+Cavatappi,Oats and Grains
+Cavatelli,Oats and Grains
+Cencioni,Oats and Grains
+cereal,Oats and Grains
+Chifferi,Oats and Grains
+chip,Oats and Grains
+Ciriole,Oats and Grains
+Conchiglie,Oats and Grains
+Conchigliette,Oats and Grains
+Conchiglioni,Oats and Grains
+Corallini,Oats and Grains
+Corzetti,Oats and Grains
+cracker,Oats and Grains
+Creste di galli,Oats and Grains
+Croxetti,Oats and Grains
+De Cecco,Oats and Grains
+Ditali,Oats and Grains
+Ditalini,Oats and Grains
+Divella,Oats and Grains
+Elicoidali Tortiglioni,Oats and Grains
+Fagioloni,Oats and Grains
+Fagottini,Oats and Grains
+Farfalle,Oats and Grains
+Farfalline,Oats and Grains
+Farfalloni,Oats and Grains
+Fedelini,Oats and Grains
+Fettucce,Oats and Grains
+Fettuccine,Oats and Grains
+Fettucelle,Oats and Grains
+Fideos,Oats and Grains
+Filini,Oats and Grains
+Fiorentine,Oats and Grains
+Fiori,Oats and Grains
+flour,Oats and Grains
+Foglie d’ulivo,Oats and Grains
+Fregula,Oats and Grains
+Funghini,Oats and Grains
+Fusi,Oats and Grains
+Fusilli,Oats and Grains
+Garganelli,Oats and Grains
+Gemelli,Oats and Grains
+Gigli,Oats and Grains
+Girandole,Oats and Grains
+Gnocchi,Oats and Grains
+grain,Oats and Grains
+Gramigna,Oats and Grains
+granola ,Oats and Grains
+Grattini,Oats and Grains
+Grattoni,Oats and Grains
+La Molisana,Oats and Grains
+Lagane,Oats and Grains
+Lanterne,Oats and Grains
+Lasagne,Oats and Grains
+Lasagnette,Oats and Grains
+Lasagnotte,Oats and Grains
+Linguettine,Oats and Grains
+Linguine,Oats and Grains
+Lumache,Oats and Grains
+Lumaconi,Oats and Grains
+Macaroni,Oats and Grains
+Maccheroncelli,Oats and Grains
+Maccheroni al pèttine,Oats and Grains
+Maccheroni alla molinara,Oats and Grains
+Mafalde,Oats and Grains
+Mafaldine,Oats and Grains
+Malloreddus,Oats and Grains
+Maltagliati,Oats and Grains
+Mandala,Oats and Grains
+Manicotti,Oats and Grains
+Marille,Oats and Grains
+Marziani,Oats and Grains
+Matriciani,Oats and Grains
+Maultasche,Oats and Grains
+Mezzani,Oats and Grains
+Mezze penne,Oats and Grains
+Mezzelune,Oats and Grains
+Mezzi bombardoni,Oats and Grains
+Midolline,Oats and Grains
+millet,Oats and Grains
+oat,Oats and Grains
+Occhi di Lupo,Oats and Grains
+Occhi di pernice,Oats and Grains
+Orecchiette,Oats and Grains
+Orzo,Oats and Grains
+Paccheri,Oats and Grains
+Pappardelle,Oats and Grains
+Passatelli,Oats and Grains
+Pasta,Oats and Grains
+Pastina,Oats and Grains
+Pelmeni,Oats and Grains
+Penne,Oats and Grains
+Pennoni,Oats and Grains
+Perciatelli,Oats and Grains
+Pici,Oats and Grains
+Pillus,Oats and Grains
+Pipe rigate,Oats and Grains
+Pizzoccheri,Oats and Grains
+Puntine,Oats and Grains
+Quadrefiore,Oats and Grains
+Quadrettini,Oats and Grains
+Radiatori,Oats and Grains
+Rana,Oats and Grains
+Ravioli,Oats and Grains
+Ricciolini,Oats and Grains
+Ricciutelle,Oats and Grains
+rice,Oats and Grains
+Rigatoncini,Oats and Grains
+Rigatoni,Oats and Grains
+Risi,Oats and Grains
+risoni,Oats and Grains
+Rombi,Oats and Grains
+Rotelle,Oats and Grains
+Rotini,Oats and Grains
+rye,Oats and Grains
+Sacchetti,Oats and Grains
+Sacchettini,Oats and Grains
+Sacchettoni,Oats and Grains
+Sagnarelli,Oats and Grains
+Sagne ‘ncannulate,Oats and Grains
+Sagnette,Oats and Grains
+Scialatelli,Oats and Grains
+Scialatelli or scialatielli,Oats and Grains
+Seme di melone,Oats and Grains
+Sorprese,Oats and Grains
+Spaghetti,Oats and Grains
+Spaghettini,Oats and Grains
+Spaghettoni,Oats and Grains
+Spätzle,Oats and Grains
+Spirali,Oats and Grains
+Spiralini Scharfalini,Oats and Grains
+Stelle,Oats and Grains
+Stelline,Oats and Grains
+Stortini,Oats and Grains
+Stringozzi,Oats and Grains
+Strozzapreti,Oats and Grains
+Tagliatelle,Oats and Grains
+Taglierini,Oats and Grains
+Testaroli,Oats and Grains
+Torchio,Oats and Grains
+Tortelli,Oats and Grains
+Tortellini,Oats and Grains
+Tortelloni,Oats and Grains
+Trenette,Oats and Grains
+Trenne,Oats and Grains
+Tripoline,Oats and Grains
+Tripolini,Oats and Grains
+Troccoli,Oats and Grains
+Trofie,Oats and Grains
+Tuffoli,Oats and Grains
+Tufoli,Oats and Grains
+Vermicelli,Oats and Grains
+saltine,Oats and Grains
+Vermicelloni,Oats and Grains
+Voiello,Oats and Grains
+wheat,Oats and Grains
+whole wheat,Oats and Grains
+Ziti,Oats and Grains
+Zitoni,Oats and Grains
+condiment,Sauce
+dijon,Sauce
+dressing,Sauce
+ketchup,Sauce
+mustard,Sauce
+Siracha,Sauce
+relish,Sauce
+remoulade,Sauce
+sauce,Sauce
+vinaigrette,Sauce
+worcestershire,Sauce
+pesto,"Sauce, Dairy"
+ranch,"Sauce, Dairy"
+miso,Soy
+natto,Soy
+soy,Soy
+soybean,Soy
+tofu,Soy
+adzuki,Vegetables
+agave,Vegetables
+allium,Vegetables
+arrowhead,Vegetables
+arrowroot,Vegetables
+artichoke,Vegetables
+asparagus,Vegetables
+avocado,Vegetables
+bamboo,Vegetables
+bean,Vegetables
+salsa,Vegetables
+beet,Vegetables
+beetroot,Vegetables
+bell,Vegetables
+brassicas,Vegetables
+broccoli,Vegetables
+bur,Vegetables
+cabbage,Vegetables
+calabash,Vegetables
+cardoon,Vegetables
+carob,Vegetables
+carrot,Vegetables
+cassava,Vegetables
+cattail,Vegetables
+cauliflower,Vegetables
+celeriac,Vegetables
+chanterelle,Vegetables
+chard,Vegetables
+celery,Vegetables
+chayote,Vegetables
+chicory,Vegetables
+chilie,Vegetables
+chile,Meat
+chinese water,Vegetables
+choy,Vegetables
+corn,Vegetables
+cress,Vegetables
+crosne,Vegetables
+cubanelle,Vegetables
+cucumber,Vegetables
+cucurbita,Vegetables
+daikon,Vegetables
+edamame,Vegetables
+eddoe,Vegetables
+endive,Vegetables
+enokitake,Vegetables
+fern,Vegetables
+fungus,Vegetables
+gourd,Vegetables
+groundcherry,Vegetables
+heart,Vegetables
+jalapeno,Vegetables
+jew's ear,Vegetables
+jicama,Vegetables
+jute,Vegetables
+kai-lan,Vegetables
+kale,Vegetables
+kohlrabi,Vegetables
+komatsuna,Vegetables
+leek,Vegetables
+lentil,Vegetables
+lentils,Vegetables
+lettuce,Vegetables
+lotus,Vegetables
+lupine,Vegetables
+maitake,Vegetables
+morchella morel,Vegetables
+mushroom,Vegetables
+musk,Vegetables
+nopal,Vegetables
+okra,Vegetables
+olive,Vegetables
+onion,Vegetables
+parsnip,Vegetables
+parsely,Vegetables
+pea,Vegetables
+pepper,Vegetables
+pimento,Vegetables
+plant,Vegetables
+pokeweed,Vegetables
+potato,Vegetables
+pulses,Vegetables
+pumpkin,Vegetables
+racemosus,Vegetables
+radish,Vegetables
+rape,Vegetables
+rapini,Vegetables
+rhubarb,Vegetables
+roots,Vegetables
+salsify,Vegetables
+salsify,Vegetables
+sesbania,Vegetables
+shallot,Vegetables
+spinach,Vegetables
+sprout,Vegetables
+squash,Vegetables
+stalks,Vegetables
+swede,Vegetables
+sweetvetch,Vegetables
+taro,Vegetables
+thistle,Vegetables
+tinda,Vegetables
+tomato,Vegetables
+yam,Vegetables
+yautia,Vegetables
+zucchini,Vegetables
