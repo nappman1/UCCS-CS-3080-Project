@@ -518,7 +518,7 @@ def console_display_hor(dates_list,day_list,work_time = None):
     print(f"{all_day}".center(width))
 
     if work_time is not None:
-        all_times = f"".join(f"{times:<14} pm" for times in work_time)
+        all_times = f"".join(f"{times + "pm":<14}" for times in work_time)
         print(f"{all_times}".center(width))
 
 #converts 12:00pm-11:59pm hours string into max cooking times based on an equation
@@ -549,6 +549,8 @@ def max_cook_time_convert(pm_hours:list[str]):
 
 #If the kitchen has more than one chef, will ask for which chefs are cooking on which days.
 def console_ask_chefs(curr_kitch:kitch):
+    if curr_kitch.chefs is None or len(curr_kitch.chefs) == 0:
+        return [Chef()]* curr_kitch.weekLength
     if len(curr_kitch.chefs) == 1:
         return [curr_kitch.chefs[0]]* curr_kitch.weekLength
     while True:
